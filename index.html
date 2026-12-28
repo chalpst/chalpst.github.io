@@ -118,7 +118,7 @@ footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);color:v
       check what's new in AI, tick each stop off, and note what stood out. Below that is how I
       judge quality, and the tools and terms I use to do it.</p>
     <div class="stats">
-      <span class="stat"><b>4,000+</b> studies completed</span>
+      <span class="stat"><b>4,000+</b> studies completed on Prolific</span>
       <span class="stat"><b>99.9%</b> approval rating</span>
       <span class="stat">Specialized participant · AI evaluation</span>
     </div>
@@ -128,6 +128,7 @@ footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);color:v
     <h2 id="rounds-h">Today's rounds</h2>
     <p class="section-note">Open each stop, have a proper look, then mark it done. When the
       rounds are finished, copy or download the log entry to keep the record.</p>
+    <p style="margin:-4px 0 16px"><a class="btn secondary" style="display:inline-flex;align-items:center;min-height:44px;max-width:100%;text-decoration:none" href="https://muse.ai/s/daily-rounds-xqxj7hixixpxqvxqy/MnIHRhEWmOo8nVdZJSL1b9SDbWc3HCEQjNd72D6jZdg" target="_blank" rel="noopener noreferrer">View my daily log — past check-ins &amp; streak</a></p>
 
     <div class="progress-card">
       <div class="progress-top">
@@ -189,7 +190,7 @@ footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);color:v
     <div class="card quality" style="margin-top:14px">
       <p>I give my true judgement, not the answer I think the researcher wants. If a response
         is wrong, incomplete, or doesn't follow the instructions, I say so — and I say why.</p>
-      <p>I read carefully before I rate. Experience makes it easy to scan and move fast, so I
+      <p>I read carefully before I rate. Experience makes it easy to scan quickly, so I
         deliberately slow down when I catch myself rushing. A rating I can't justify in plain
         words isn't a rating I'm finished with.</p>
       <p>I keep up with AI every day — new models, new tools, new ways of prompting — so my
@@ -262,12 +263,12 @@ var stops = [
 
 var terms = [
   ["Topic Drift", "wanders off the topic, then comes back, minor"],
-  ["Logical break", "A does not lead to B; a step is missing"],
-  ["Sequence break", "the order does not make sense. Events, steps, or scenes happen out of order, a step is missing, or something happens before its cause"],
-  ["Anatomical error", "too many fingers, extra leg, head misplaced or disappears. Example: Frame 132 — while the dog is crossing the path, its head shifts to the back of its body"],
+  ["Logical break", "A does not lead to B"],
+  ["Sequence break", "the order does not make sense. Events happen out of order or something happens before its cause"],
+  ["Anatomical error", "too many fingers, extra leg, a head is misplaced or disappears"],
   ["Continuity error", "object jumps position, or changes shape, size, or colour, with no reason for the change"],
-  ["Blur artifact", "motion blur for something moving, static blur for something that should be still"],
-  ["Duplication error", "a person or object appears twice, or two different people or objects are exact copies"],
+  ["Blur artifact", "motion blur for something moving, static blur for something that should be still, when blur is unnecessary"],
+  ["Duplication error", "a person or object appears twice, or two different people or objects are exact copies, or two different people have the exact same face or clothes"],
   ["Lip sync error", "lips do not match the words being spoken"],
   ["Text error", "text is gibberish, misspelled, or unreadable"],
   ["Physics error", "something moves or falls in a way that breaks physics"],
